@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alraed Energy | Produits</title>
+  <meta name="description" content="Catalogue produits solaires : panneaux, onduleurs, accessoires. Devis rapide via WhatsApp." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root{
+      --brand:#0d6efd;
+      --ink:#0b1220;
+      --muted:#6b7280;
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --line:#e5e7eb;
+    }
+    body{ background:var(--bg); color:var(--ink); }
+    .navbar{ background:#fff; border-bottom:1px solid var(--line); }
+    .hero{
+      background: radial-gradient(900px 380px at 10% 10%, rgba(13,110,253,.15), transparent 60%),
+                  radial-gradient(900px 380px at 90% 10%, rgba(16,185,129,.10), transparent 60%),
+                  #fff;
+      border-bottom:1px solid var(--line);
+    }
+    .hero .badge{ border:1px solid var(--line); background:#fff; color:var(--ink); }
+    .pill{
+      border:1px solid var(--line);
+      background:#fff;
+      color:var(--ink);
+      border-radius:999px;
+      padding:.4rem .75rem;
+      font-weight:600;
+      cursor:pointer;
+      user-select:none;
+    }
+    .pill.active{ background:var(--brand); color:#fff; border-color:var(--brand); }
+    .cardx{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:16px;
+      overflow:hidden;
+      transition: transform .12s ease, box-shadow .12s ease;
+      box-shadow: 0 10px 24px rgba(15,23,42,.06);
+      height: 100%;
+    }
+    .cardx:hover{ transform: translateY(-2px); box-shadow: 0 14px 30px rgba(15,23,42,.10); }
+    .thumb{
+      background:#fff;
+      aspect-ratio: 16/10;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:14px;
+    }
+    .thumb img{ max-width:100%; max-height:100%; object-fit:contain; }
+    .meta{ padding:14px 14px 0 14px; }
+    .title{ font-weight:800; margin:0; }
+    .sub{ color:var(--muted); margin:6px 0 0 0; font-size:.95rem; }
+    .actions{ padding:14px; display:flex; gap:10px; flex-wrap:wrap; }
+    .btn-soft{
+      background:#eef2ff;
+      border:1px solid #dbeafe;
+      color:#1d4ed8;
+      font-weight:700;
+    }
+    .btn-soft:hover{ background:#e0e7ff; }
+    .btn-whatsapp{
+      background:#16a34a;
+      border:1px solid #16a34a;
+      color:#fff;
+      font-weight:800;
+    }
+    .btn-whatsapp:hover{ filter:brightness(.95); color:#fff; }
+    .searchbar{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:12px;
+      box-shadow: 0 10px 24px rgba(15,23,42,.06);
+    }
+    .searchbar input{ border:none; outline:none; }
+    .brand-card{
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:16px;
+      padding:14px;
+      display:flex;
+      align-items:center;
+      gap:14px;
+      cursor:pointer;
+      transition: transform .12s ease, box-shadow .12s ease;
+      box-shadow: 0 10px 24px rgba(15,23,42,.06);
+    }
+    .brand-card:hover{ transform: translateY(-2px); box-shadow: 0 14px 30px rgba(15,23,42,.10); }
+    .brand-logo{
+      width:64px; height:64px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      background:#fff;
+      display:flex; align-items:center; justify-content:center;
+      overflow:hidden;
+      flex:0 0 auto;
+    }
+    .brand-logo img{ width:100%; height:100%; object-fit:contain; padding:10px; }
+    footer{
+      background:#0b1220;
+      color:#e5e7eb;
+      margin-top: 36px;
+    }
+    footer a{ color:#e5e7eb; text-decoration:none; }
+    footer a:hover{ text-decoration:underline; }
+    .partner-logos img{
+      height:28px; width:auto; object-fit:contain;
+      filter: brightness(1.2);
+      opacity:.95;
+    }
+    .table-sm td, .table-sm th{ padding:.45rem .55rem; }
+    .modal-header{ border-bottom:1px solid var(--line); background:#fff; }
+    .modal-body{ background:var(--bg); }
+    .spec-wrap{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:14px;
+    }
+    .mini-note{ color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-sun-fill text-warning"></i> Alraed Energy
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="topNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold" href="produits.html">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="btn btn-whatsapp ms-lg-2" id="waTop" href="#" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero py-4">
+    <div class="container">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="badge rounded-pill px-3 py-2 mb-2">
+            <i class="bi bi-lightning-charge-fill text-primary"></i> Catalogue Produits
+          </span>
+          <h1 class="fw-black mb-1" style="font-weight:900;">Produits Solaires & Accessoires</h1>
+          <p class="text-secondary mb-0">Recherche + tri rapide. Demande de prix instant sur WhatsApp.</p>
+        </div>
+        <div class="d-flex gap-2">
+          <a id="igTop" class="btn btn-soft" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-instagram"></i> Instagram
+          </a>
+          <a id="waTop2" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp"></i> Devis WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-4">
+
+    <!-- SEARCH -->
+    <div class="searchbar mb-3">
+      <div class="row g-2 align-items-center">
+        <div class="col-lg-6">
+          <div class="d-flex align-items-center gap-2">
+            <i class="bi bi-search text-secondary"></i>
+            <input id="searchInput" class="w-100" type="text" placeholder="Rechercher : panneau, onduleur, câble, parafoudre..." />
+          </div>
+        </div>
+        <div class="col-lg-6 text-lg-end">
+          <span class="mini-note">
+            <i class="bi bi-funnel"></i> Utilise les boutons ci-dessous pour trier rapidement.
+          </span>
+        </div>
+      </div>
+
+      <!-- FILTER BUTTONS -->
+      <div class="d-flex flex-wrap gap-2 mt-3" id="filterBar">
+        <span class="pill active" data-filter="all">Tous</span>
+        <span class="pill" data-filter="panneaux">Panneaux solaires</span>
+        <span class="pill" data-filter="ondulateurs">Onduleurs</span>
+        <span class="pill" data-filter="batteries">Batteries</span>
+        <span class="pill" data-filter="protections">Protections DC</span>
+        <span class="pill" data-filter="cables">Câbles</span>
+        <span class="pill" data-filter="pompage">Pompage</span>
+      </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="row g-3" id="grid">
+
+      <!-- PANNEAUX -->
+      <div class="col-md-6 col-lg-4 product" data-cat="panneaux" data-keywords="panneau solaire trina jinko canadian solar pv module">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/brands/jinko.png" alt="Panneaux Solaires">
+          </div>
+          <div class="meta">
+            <p class="title">Panneaux Solaires</p>
+            <p class="sub">Clique pour choisir la marque (Jinko / Trina / Canadian) + fiches PDF.</p>
+          </div>
+          <div class="actions">
+            <button class="btn btn-soft" data-bs-toggle="modal" data-bs-target="#modalSolarBrands">
+              <i class="bi bi-grid-1x2"></i> Choisir Marque
+            </button>
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un prix pour des panneaux solaires (merci).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ONDULATEURS -->
+      <div class="col-md-6 col-lg-4 product" data-cat="ondulateurs" data-keywords="onduleur hybride off grid on grid inverter">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/ondulateur_hybride.jpg" alt="Onduleurs">
+          </div>
+          <div class="meta">
+            <p class="title">Onduleurs</p>
+            <p class="sub">Clique : choisir type (Hybride / Off-Grid / On-Grid).</p>
+          </div>
+          <div class="actions">
+            <button class="btn btn-soft" data-bs-toggle="modal" data-bs-target="#modalOnduleurs">
+              <i class="bi bi-toggles2"></i> Types d’Onduleurs
+            </button>
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour un onduleur (hybride/off-grid/on-grid).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BATTERIE -->
+      <div class="col-md-6 col-lg-4 product" data-cat="batteries" data-keywords="batterie solaire lithium gel">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/batterie_solaire.jpeg" alt="Batterie solaire">
+          </div>
+          <div class="meta">
+            <p class="title">Batteries Solaires</p>
+            <p class="sub">Stockage énergie (selon dispo).</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour une batterie solaire (capacité/prix).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROTECTIONS -->
+      <div class="col-md-6 col-lg-4 product" data-cat="protections" data-keywords="fusible dc disjoncteur dc parafoudre protection">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/fusibles_dc.jpeg" alt="Fusibles DC">
+          </div>
+          <div class="meta">
+            <p class="title">Fusibles DC</p>
+            <p class="sub">Protection côté PV / batteries.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour fusibles DC (tension/ampérage).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 product" data-cat="protections" data-keywords="disjoncteur dc protection photovoltaïque">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/disjoncteur_dc.jpeg" alt="Disjoncteur DC">
+          </div>
+          <div class="meta">
+            <p class="title">Disjoncteurs DC</p>
+            <p class="sub">Protection circuit PV/DC.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour disjoncteur DC (V/A).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 product" data-cat="protections" data-keywords="parafoudre pv dc surtension">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/parafoudre.jpeg" alt="Parafoudre">
+          </div>
+          <div class="meta">
+            <p class="title">Parafoudre PV/DC</p>
+            <p class="sub">Protection surtensions.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour parafoudre PV/DC.">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CABLES -->
+      <div class="col-md-6 col-lg-4 product" data-cat="cables" data-keywords="cable solaire pv 4mm 6mm">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/cable_solaire.jpg" alt="Câble solaire">
+          </div>
+          <div class="meta">
+            <p class="title">Câbles Solaires</p>
+            <p class="sub">PV 4mm² / 6mm² (selon besoin).</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour câble solaire (section/longueur).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 product" data-cat="cables" data-keywords="cable immergé pompe submersible">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/cable_immerger.jpg" alt="Câble immergé">
+          </div>
+          <div class="meta">
+            <p class="title">Câbles Immergés</p>
+            <p class="sub">Pour pompes / installations submersibles.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour câble immergé (section/longueur).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- POMPAGE -->
+      <div class="col-md-6 col-lg-4 product" data-cat="pompage" data-keywords="variateur pompage solaire inverter pump">
+        <div class="cardx">
+          <div class="thumb">
+            <img src="img/products/variateur_de_pompage.jpg" alt="Variateur de pompage">
+          </div>
+          <div class="meta">
+            <p class="title">Variateur de Pompage</p>
+            <p class="sub">Pompage solaire (selon modèle).</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+               data-msg="Bonjour, je veux un devis pour variateur de pompage (kW/HP).">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="pt-4 pb-3">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <i class="bi bi-sun-fill text-warning fs-5"></i>
+            <span class="fw-bold">Alraed Energy</span>
+          </div>
+          <div class="text-white-50">Solutions solaires : résidentiel, industriel, pompage.</div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="fw-bold mb-2">Contacts</div>
+          <div class="d-flex flex-column gap-1 text-white-50">
+            <a id="waFooter" href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp: +212 677-315076</a>
+            <a id="igFooter" href="#" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> Instagram</a>
+            <a href="contact.html"><i class="bi bi-geo-alt"></i> Contact</a>
+          </div>
+        </div>
+
+        <div class="col-lg-3">
+          <div class="fw-bold mb-2">Partenaires</div>
+          <div class="partner-logos d-flex align-items-center gap-3 flex-wrap">
+            <img src="img/brands/trina.png" alt="Trina Solar">
+            <img src="img/brands/canadian.png" alt="Canadian Solar">
+            <img src="img/brands/jinko.png" alt="Jinko Solar">
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-3">
+      <div class="d-flex flex-wrap justify-content-between gap-2 text-white-50 small">
+        <span>© <span id="year"></span> Alraed Energy</span>
+        <span>Produits & fiches techniques (PDF)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: SOLAR BRANDS -->
+  <div class="modal fade" id="modalSolarBrands" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+      <div class="modal-content" style="border-radius:18px;">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title fw-bold mb-0">Panneaux Solaires — Choisir la marque</h5>
+            <div class="mini-note">Clique une marque pour voir les séries + spécifications + PDF.</div>
+          </div>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="row g-3">
+
+            <div class="col-lg-4">
+              <div class="brand-card" onclick="openBrand('jinko')">
+                <div class="brand-logo"><img src="img/brands/jinko.png" alt="Jinko"></div>
+                <div>
+                  <div class="fw-bold">Jinko Solar</div>
+                  <div class="text-secondary">4 séries (615–635 / 605–630 / 565–590 / 585–610)</div>
+                </div>
+                <div class="ms-auto text-primary"><i class="bi bi-chevron-right"></i></div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="brand-card" onclick="openBrand('trina')">
+                <div class="brand-logo"><img src="img/brands/trina.png" alt="Trina"></div>
+                <div>
+                  <div class="fw-bold">Trina Solar</div>
+                  <div class="text-secondary">Séries Vertex / N-type (selon PDF)</div>
+                </div>
+                <div class="ms-auto text-primary"><i class="bi bi-chevron-right"></i></div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="brand-card" onclick="openBrand('canadian')">
+                <div class="brand-logo"><img src="img/brands/canadian.png" alt="Canadian"></div>
+                <div>
+                  <div class="fw-bold">Canadian Solar</div>
+                  <div class="text-secondary">Gammes selon arrivage</div>
+                </div>
+                <div class="ms-auto text-primary"><i class="bi bi-chevron-right"></i></div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="mt-3" id="brandView" style="display:none;">
+            <div class="spec-wrap">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div>
+                  <h5 class="fw-bold mb-1" id="brandTitle">Marque</h5>
+                  <div class="mini-note" id="brandSubtitle"></div>
+                </div>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-soft" onclick="backToBrands()">
+                    <i class="bi bi-arrow-left"></i> Retour
+                  </button>
+                  <a class="btn btn-whatsapp" id="waBrand" href="#" target="_blank" rel="noopener">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <hr class="my-3">
+
+              <div id="brandJinko" style="display:none;">
+                <div class="row g-3">
+
+                  <div class="col-md-6 col-lg-3">
+                    <div class="cardx">
+                      <div class="thumb">
+                        <img src="img/jinko/Jinko-580-590-595-1.png" alt="Jinko 615-635">
+                      </div>
+                      <div class="meta">
+                        <p class="title">Jinko 615–635W</p>
+                        <p class="sub">78HL4-BDV + PDF</p>
+                      </div>
+                      <div class="actions">
+                        <button class="btn btn-soft" onclick="openSeries('jinko_615_635')">
+                          <i class="bi bi-file-earmark-text"></i> Voir specs
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 col-lg-3">
+                    <div class="cardx">
+                      <div class="thumb">
+                        <img src="img/jinko/Jinko-605-6302.png" alt="Jinko 605-630">
+                      </div>
+                      <div class="meta">
+                        <p class="title">Jinko 605–630W</p>
+                        <p class="sub">66HL4M-BDV + PDF</p>
+                      </div>
+                      <div class="actions">
+                        <button class="btn btn-soft" onclick="openSeries('jinko_605_630')">
+                          <i class="bi bi-file-earmark-text"></i> Voir specs
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 col-lg-3">
+                    <div class="cardx">
+                      <div class="thumb">
+                        <img src="img/jinko/Jinko-580-590-5953.png" alt="Jinko 565-590">
+                      </div>
+                      <div class="meta">
+                        <p class="title">Jinko 565–590W</p>
+                        <p class="sub">72HL4-BDV3 + PDF</p>
+                      </div>
+                      <div class="actions">
+                        <button class="btn btn-soft" onclick="openSeries('jinko_565_590')">
+                          <i class="bi bi-file-earmark-text"></i> Voir specs
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 col-lg-3">
+                    <div class="cardx">
+                      <div class="thumb">
+                        <img src="img/jinko/Jinko-580-590-5954.png" alt="Jinko 585-610">
+                      </div>
+                      <div class="meta">
+                        <p class="title">Jinko 585–610W</p>
+                        <p class="sub">72HL4-BDV4 + PDF</p>
+                      </div>
+                      <div class="actions">
+                        <button class="btn btn-soft" onclick="openSeries('jinko_585_610')">
+                          <i class="bi bi-file-earmark-text"></i> Voir specs
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div id="brandTrina" style="display:none;">
+                <div class="text-secondary">
+                  Trina Solar : tu peux ajouter tes séries ici comme Jinko (images + PDF).
+                </div>
+              </div>
+
+              <div id="brandCanadian" style="display:none;">
+                <div class="text-secondary">
+                  Canadian Solar : tu peux ajouter tes séries ici (images + PDF).
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: SERIES DETAILS -->
+  <div class="modal fade" id="modalSeries" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+      <div class="modal-content" style="border-radius:18px;">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title fw-bold mb-0" id="seriesTitle">Série</h5>
+            <div class="mini-note" id="seriesSub"></div>
+          </div>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-lg-5">
+              <div class="spec-wrap">
+                <div id="seriesCarouselWrap"></div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="spec-wrap">
+                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center">
+                  <div class="fw-bold">Spécifications</div>
+                  <div class="d-flex gap-2">
+                    <a id="seriesPdf" class="btn btn-soft" href="#" target="_blank" rel="noopener">
+                      <i class="bi bi-file-earmark-pdf"></i> Télécharger PDF
+                    </a>
+                    <a id="seriesWa" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener">
+                      <i class="bi bi-whatsapp"></i> Demander prix
+                    </a>
+                  </div>
+                </div>
+
+                <hr class="my-3">
+                <div id="seriesSpecsTables"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ONDULEURS -->
+  <div class="modal fade" id="modalOnduleurs" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content" style="border-radius:18px;">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title fw-bold mb-0">Onduleurs — Types</h5>
+            <div class="mini-note">Un seul bouton “Onduleurs” puis tu choisis le type.</div>
+          </div>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="accordion" id="accOnd">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#hyb">
+                  Onduleur Hybride
+                </button>
+              </h2>
+              <div id="hyb" class="accordion-collapse collapse show" data-bs-parent="#accOnd">
+                <div class="accordion-body d-flex justify-content-between align-items-center gap-2 flex-wrap">
+                  <span class="text-secondary">PV + Batterie + Réseau</span>
+                  <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+                     data-msg="Bonjour, je veux un devis onduleur HYBRIDE (puissance kW + batterie).">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#offg">
+                  Onduleur Off-Grid
+                </button>
+              </h2>
+              <div id="offg" class="accordion-collapse collapse" data-bs-parent="#accOnd">
+                <div class="accordion-body d-flex justify-content-between align-items-center gap-2 flex-wrap">
+                  <span class="text-secondary">Autonome (batteries)</span>
+                  <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+                     data-msg="Bonjour, je veux un devis onduleur OFF-GRID (puissance kW).">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ong">
+                  Onduleur On-Grid
+                </button>
+              </h2>
+              <div id="ong" class="accordion-collapse collapse" data-bs-parent="#accOnd">
+                <div class="accordion-body d-flex justify-content-between align-items-center gap-2 flex-wrap">
+                  <span class="text-secondary">Connecté réseau (sans batterie)</span>
+                  <a class="btn btn-whatsapp waBtn" href="#" target="_blank" rel="noopener"
+                     data-msg="Bonjour, je veux un devis onduleur ON-GRID (puissance kW).">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ========= CONFIG =========
+    const PHONE_WA = "212677315076";
+    const INSTAGRAM_URL = "https://www.instagram.com/alraed_energy?igsh=MTdwNzY5eG45Ymx1Mg==";
+
+    function waLink(message){
+      const text = encodeURIComponent(message || "Bonjour, je veux un devis svp.");
+      return "https://wa.me/" + PHONE_WA + "?text=" + text;
+    }
+
+    function setGlobalLinks(){
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      document.getElementById("waTop").href   = waLink("Bonjour Alraed Energy, j'ai besoin d'un devis.");
+      document.getElementById("waTop2").href  = waLink("Bonjour Alraed Energy, je veux un devis (merci).");
+      document.getElementById("waFooter").href= waLink("Bonjour Alraed Energy, je veux un devis (contact).");
+
+      document.getElementById("igTop").href = INSTAGRAM_URL;
+      document.getElementById("igFooter").href = INSTAGRAM_URL;
+
+      document.querySelectorAll(".waBtn").forEach(btn=>{
+        const msg = btn.getAttribute("data-msg") || "Bonjour, je veux un devis svp.";
+        btn.href = waLink(msg);
+      });
+    }
+
+    // ========= FILTER + SEARCH =========
+    function setFilters(){
+      const pills = document.querySelectorAll("#filterBar .pill");
+      const items = document.querySelectorAll("#grid .product");
+      const input = document.getElementById("searchInput");
+
+      function apply(){
+        const active = document.querySelector("#filterBar .pill.active");
+        const filter = active ? active.dataset.filter : "all";
+        const q = (input.value || "").trim().toLowerCase();
+
+        items.forEach(el=>{
+          const cat = el.dataset.cat;
+          const keys = (el.dataset.keywords || "").toLowerCase();
+          const matchCat = (filter === "all") || (cat === filter);
+          const matchQ = (!q) || keys.includes(q);
+          el.style.display = (matchCat && matchQ) ? "" : "none";
+        });
+      }
+
+      pills.forEach(p=>{
+        p.addEventListener("click", ()=>{
+          pills.forEach(x=>x.classList.remove("active"));
+          p.classList.add("active");
+          apply();
+        });
+      });
+
+      input.addEventListener("input", apply);
+    }
+
+    // ========= BRAND VIEW =========
+    function backToBrands(){
+      document.getElementById("brandView").style.display = "none";
+    }
+
+    function openBrand(brand){
+      document.getElementById("brandView").style.display = "";
+      document.getElementById("brandJinko").style.display = "none";
+      document.getElementById("brandTrina").style.display = "none";
+      document.getElementById("brandCanadian").style.display = "none";
+
+      const waBrand = document.getElementById("waBrand");
+
+      if(brand === "jinko"){
+        document.getElementById("brandTitle").textContent = "Jinko Solar";
+        document.getElementById("brandSubtitle").textContent = "Choisis une série pour voir specs + PDF + WhatsApp.";
+        document.getElementById("brandJinko").style.display = "";
+        waBrand.href = waLink("Bonjour, je veux un devis panneaux Jinko (merci).");
+      }else if(brand === "trina"){
+        document.getElementById("brandTitle").textContent = "Trina Solar";
+        document.getElementById("brandSubtitle").textContent = "Ajoute tes séries Trina ici (images + PDF).";
+        document.getElementById("brandTrina").style.display = "";
+        waBrand.href = waLink("Bonjour, je veux un devis panneaux Trina (merci).");
+      }else{
+        document.getElementById("brandTitle").textContent = "Canadian Solar";
+        document.getElementById("brandSubtitle").textContent = "Ajoute tes séries Canadian ici (images + PDF).";
+        document.getElementById("brandCanadian").style.display = "";
+        waBrand.href = waLink("Bonjour, je veux un devis panneaux Canadian Solar (merci).");
+      }
+    }
+
+    // ========= SERIES DATA =========
+    const SERIES = {
+      jinko_615_635: {
+        title: "Jinko Solar 615–635W (78HL4-BDV)",
+        sub: "Bifacial (Dual Glass) — 156 cellules",
+        pdf: "pdf/jinko/JKM615-635N-78HL4-BDV-F8-EN-1-1.pdf",
+        whatsappMsg: "Bonjour, je veux un devis panneaux Jinko 615–635W (78HL4-BDV).",
+        images: ["img/jinko/Jinko-580-590-595-1.png"],
+        tables: `
+          <div class="mb-3">
+            <div class="fw-bold mb-2">Paramètres électriques (STC)</div>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle">
+                <thead class="table-light">
+                  <tr>
+                    <th>Paramètre</th>
+                    <th>615W</th><th>620W</th><th>625W</th><th>630W</th><th>635W</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Pmax</td><td>615 W</td><td>620 W</td><td>625 W</td><td>630 W</td><td>635 W</td></tr>
+                  <tr><td>Vmp</td><td>47.20 V</td><td>47.37 V</td><td>47.54 V</td><td>47.70 V</td><td>47.86 V</td></tr>
+                  <tr><td>Imp</td><td>13.03 A</td><td>13.09 A</td><td>13.15 A</td><td>13.21 A</td><td>13.27 A</td></tr>
+                  <tr><td>Voc</td><td>56.69 V</td><td>56.82 V</td><td>56.95 V</td><td>57.08 V</td><td>57.21 V</td></tr>
+                  <tr><td>Isc</td><td>13.68 A</td><td>13.74 A</td><td>13.80 A</td><td>13.86 A</td><td>13.92 A</td></tr>
+                  <tr><td>Rendement</td><td>22.00%</td><td>22.18%</td><td>22.36%</td><td>22.54%</td><td>22.72%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="fw-bold mb-2">Caractéristiques mécaniques</div>
+            <ul class="mb-0 text-secondary">
+              <li>Cellules : N-type Mono</li>
+              <li>Nombre : 156 (78×2)</li>
+              <li>Dimensions : 2465×1134×30 mm</li>
+              <li>Poids : 34.0 kg</li>
+              <li>Boîtier : IP68</li>
+              <li>Tension système max : 1500VDC | Fusible max : 30A</li>
+            </ul>
+          </div>
+        `
+      },
+
+      jinko_605_630: {
+        title: "Jinko Solar 605–630W (66HL4M-BDV)",
+        sub: "Bifacial — 132 cellules (66×2)",
+        pdf: "pdf/jinko/JINKO-JKM605-630N-66HL4M-BDV-2.pdf",
+        whatsappMsg: "Bonjour, je veux un devis panneaux Jinko 605–630W (66HL4M-BDV).",
+        images: ["img/jinko/Jinko-605-6302.png"],
+        tables: `
+          <div class="mb-3">
+            <div class="fw-bold mb-2">Paramètres électriques (STC)</div>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle">
+                <thead class="table-light">
+                  <tr>
+                    <th>Paramètre</th>
+                    <th>605W</th><th>610W</th><th>615W</th><th>620W</th><th>625W</th><th>630W</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Pmax</td><td>605 W</td><td>610 W</td><td>615 W</td><td>620 W</td><td>625 W</td><td>630 W</td></tr>
+                  <tr><td>Vmp</td><td>40.31 V</td><td>40.46 V</td><td>40.60 V</td><td>40.74 V</td><td>40.88 V</td><td>41.02 V</td></tr>
+                  <tr><td>Imp</td><td>15.01 A</td><td>15.08 A</td><td>15.15 A</td><td>15.22 A</td><td>15.29 A</td><td>15.36 A</td></tr>
+                  <tr><td>Voc</td><td>48.48 V</td><td>48.68 V</td><td>48.88 V</td><td>49.08 V</td><td>49.28 V</td><td>49.48 V</td></tr>
+                  <tr><td>Isc</td><td>15.90 A</td><td>15.96 A</td><td>16.02 A</td><td>16.08 A</td><td>16.14 A</td><td>16.20 A</td></tr>
+                  <tr><td>Rendement</td><td>22.40%</td><td>22.58%</td><td>22.77%</td><td>22.95%</td><td>23.14%</td><td>23.32%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="fw-bold mb-2">Caractéristiques mécaniques</div>
+            <ul class="mb-0 text-secondary">
+              <li>Cellules : N-type Mono</li>
+              <li>Nombre : 132 (66×2)</li>
+              <li>Dimensions : 2382×1134×30 mm</li>
+              <li>Poids : 32.4 kg</li>
+              <li>Boîtier : IP68</li>
+              <li>Tension max : 1500VDC | Fusible max : 35A</li>
+            </ul>
+          </div>
+        `
+      },
+
+      jinko_565_590: {
+        title: "Jinko Solar 565–590W (72HL4-BDV3)",
+        sub: "Bifacial — Datasheet PDF",
+        pdf: "pdf/jinko/JINKO-JKM565-590N-72HL4-BDV3.pdf",
+        whatsappMsg: "Bonjour, je veux un devis panneaux Jinko 565–590W (72HL4-BDV3).",
+        images: ["img/jinko/Jinko-580-590-5953.png"],
+        tables: `
+          <div class="mb-3">
+            <div class="fw-bold mb-2">Exemple (590W)</div>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle">
+                <thead class="table-light"><tr><th>Paramètre</th><th>590W</th></tr></thead>
+                <tbody>
+                  <tr><td>Pmax</td><td>590 W</td></tr>
+                  <tr><td>Vmp</td><td>44.17 V</td></tr>
+                  <tr><td>Imp</td><td>13.36 A</td></tr>
+                  <tr><td>Voc</td><td>52.90 V</td></tr>
+                  <tr><td>Isc</td><td>14.07 A</td></tr>
+                  <tr><td>Rendement</td><td>22.84 %</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="text-secondary">Pour toutes les puissances, clique sur PDF.</div>
+        `
+      },
+
+      jinko_585_610: {
+        title: "Jinko Solar 585–610W (72HL4-BDV4)",
+        sub: "Bifacial — 144 cellules (72×2)",
+        pdf: "pdf/jinko/JINKO-JKM585-610N-72HL4-BDV4.pdf",
+        whatsappMsg: "Bonjour, je veux un devis panneaux Jinko 585–610W (72HL4-BDV4).",
+        images: ["img/jinko/Jinko-580-590-5954.png"],
+        tables: `
+          <div class="mb-3">
+            <div class="fw-bold mb-2">Exemple (585W)</div>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle">
+                <thead class="table-light"><tr><th>Paramètre</th><th>585W</th></tr></thead>
+                <tbody>
+                  <tr><td>Pmax</td><td>585 W</td></tr>
+                  <tr><td>Vmp</td><td>44.02 V</td></tr>
+                  <tr><td>Imp</td><td>13.29 A</td></tr>
+                  <tr><td>Voc</td><td>52.70 V</td></tr>
+                  <tr><td>Isc</td><td>14.01 A</td></tr>
+                  <tr><td>Rendement</td><td>22.65 %</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="text-secondary">Pour toutes les puissances, clique sur PDF.</div>
+        `
+      },
+    };
+
+    function openSeries(id){
+      const s = SERIES[id];
+      if(!s) return;
+
+      document.getElementById("seriesTitle").textContent = s.title;
+      document.getElementById("seriesSub").textContent = s.sub;
+
+      document.getElementById("seriesPdf").href = s.pdf;
+      document.getElementById("seriesWa").href = waLink(s.whatsappMsg);
+
+      const cid = "carouselSeries";
+      const imgs = (s.images || []).map((src, i)=>`
+        <div class="carousel-item ${i===0 ? "active":""}">
+          <div class="thumb" style="aspect-ratio:16/11;">
+            <img src="${src}" alt="${s.title}">
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("seriesCarouselWrap").innerHTML = `
+        <div id="${cid}" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">${imgs}</div>
+        </div>
+      `;
+
+      document.getElementById("seriesSpecsTables").innerHTML = s.tables || "<div class='text-secondary'>Aucune donnée.</div>";
+
+      const modal = new bootstrap.Modal(document.getElementById("modalSeries"));
+      modal.show();
+    }
+
+    setGlobalLinks();
+    setFilters();
+  </script>
+</body>
+</html>
